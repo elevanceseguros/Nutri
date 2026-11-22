@@ -114,7 +114,7 @@ export default function Post() {
 
             <h2>Conclusão</h2>
             <p>Para preparar folhas com segurança, selecione, lave individualmente, use sanitizante indicado para alimentos conforme o rótulo, seque e refrigere em recipiente limpo. O processo pode ser feito perto do consumo ou antecipadamente, desde que a conservação seja bem controlada.</p>
-            <p>Para reduzir desperdício desde a compra, veja também <Link href="/blog/como-organizar-feira-semanal">como organizar a feira semanal</Link>.</p>
+            <p>Para reduzir desperdício desde a compra, veja também <Link href="/blog/como-organizar-feira-semanal">como organizar a feira semanal</Link>. Se o produto já vem embalado, confira <Link href="/blog/salada-pronta-folhas-higienizadas-precisa-lavar-novamente">quando salada pronta e folhas higienizadas precisam — ou não — ser lavadas novamente</Link>.</p>
 
             <h2>Fontes consultadas</h2>
             <ul>

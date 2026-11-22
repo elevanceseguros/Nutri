@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "salada-pronta-folhas-higienizadas-precisa-lavar-novamente",
+    "titulo": "Salada Pronta e Folhas Higienizadas: Precisa Lavar Novamente?",
+    "descricao": "Entenda quando folhas embaladas podem ser consumidas sem nova lavagem, o que procurar no rótulo e como evitar contaminação cruzada ao abrir e guardar.",
+    "data": "22 de novembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Segurança dos alimentos",
+    "emoji": "🥗"
+  },
+  {
     "slug": "gema-verde-ovo-cozido-faz-mal-como-evitar",
     "titulo": "Gema Verde no Ovo Cozido Faz Mal? Por Que Acontece e Como Evitar",
     "descricao": "Entenda por que surge o anel verde ou cinza na gema, quando ele é seguro, como diferenciar alteração de cozimento e sinais de descarte e como reduzir a formação.",
