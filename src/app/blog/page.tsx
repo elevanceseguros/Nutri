@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "alimento-vencido-um-dia-pode-comer-validade-seguranca",
+    "titulo": "Alimento Vencido Há 1 Dia Pode Comer? Validade, Aparência e Segurança",
+    "descricao": "Entenda o que o prazo de validade garante, por que cheiro e aparência não bastam e como armazenamento, embalagem aberta e tipo de alimento mudam a decisão.",
+    "data": "23 de novembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Segurança dos alimentos",
+    "emoji": "📅"
+  },
+  {
     "slug": "salada-pronta-folhas-higienizadas-precisa-lavar-novamente",
     "titulo": "Salada Pronta e Folhas Higienizadas: Precisa Lavar Novamente?",
     "descricao": "Entenda quando folhas embaladas podem ser consumidas sem nova lavagem, o que procurar no rótulo e como evitar contaminação cruzada ao abrir e guardar.",
