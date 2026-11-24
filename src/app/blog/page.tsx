@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "feijao-com-espuma-molho-cozimento-estragou",
+    "titulo": "Feijão com Espuma Estragou? Molho, Cozimento e Sinais de Descarte",
+    "descricao": "Entenda por que o feijão pode formar espuma no molho ou no cozimento, quando isso é esperado e quais sinais indicam conservação inadequada.",
+    "data": "24 de novembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Cozinha prática",
+    "emoji": "🫘"
+  },
+  {
     "slug": "alimento-vencido-um-dia-pode-comer-validade-seguranca",
     "titulo": "Alimento Vencido Há 1 Dia Pode Comer? Validade, Aparência e Segurança",
     "descricao": "Entenda o que o prazo de validade garante, por que cheiro e aparência não bastam e como armazenamento, embalagem aberta e tipo de alimento mudam a decisão.",

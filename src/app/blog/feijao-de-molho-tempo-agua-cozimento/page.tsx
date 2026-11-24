@@ -72,7 +72,7 @@ export default function Post() {
             <li>Hidratar não torna o grão pronto para consumo.</li>
             <li>Cozimento completo e armazenamento correto continuam essenciais.</li>
           </ul>
-          <p>Leia também: <Link href="/blog/feijao-preto-carioca-branco-diferencas">diferenças entre feijão preto, carioca e branco</Link> · <Link href="/blog/arroz-feijao-cozidos-guardar-congelar-reaquecer">como guardar arroz e feijão cozidos</Link>.</p>
+          <p>Leia também: <Link href="/blog/feijao-com-espuma-molho-cozimento-estragou">por que aparece espuma no molho ou cozimento</Link> · <Link href="/blog/feijao-preto-carioca-branco-diferencas">diferenças entre feijão preto, carioca e branco</Link> · <Link href="/blog/arroz-feijao-cozidos-guardar-congelar-reaquecer">como guardar arroz e feijão cozidos</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Inclua o feijão no planejamento da semana</h2>
               <p>Gere uma sugestão de plano alimentar, adapte porções e preparos às suas preferências e procure orientação profissional quando precisar de uma estratégia individual.</p>
