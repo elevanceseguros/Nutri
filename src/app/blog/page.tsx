@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "ovo-mancha-sangue-pode-comer-descartar",
+    "titulo": "Ovo com Mancha de Sangue Pode Comer? Quando Usar ou Descartar",
+    "descricao": "Entenda por que aparecem pequenos pontos de sangue no ovo, quando uma mancha isolada não indica deterioração e quais alterações exigem descarte.",
+    "data": "25 de novembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Segurança dos alimentos",
+    "emoji": "🥚"
+  },
+  {
     "slug": "feijao-com-espuma-molho-cozimento-estragou",
     "titulo": "Feijão com Espuma Estragou? Molho, Cozimento e Sinais de Descarte",
     "descricao": "Entenda por que o feijão pode formar espuma no molho ou no cozimento, quando isso é esperado e quais sinais indicam conservação inadequada.",

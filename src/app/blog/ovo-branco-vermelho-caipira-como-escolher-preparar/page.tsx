@@ -90,7 +90,7 @@ export default function Post() {
             <li>ovo cru ou malpassado aumenta o risco microbiológico;</li>
             <li>a melhor compra depende das prioridades, do uso e do orçamento.</li>
           </ul>
-          <p>Leia também: <Link href="/blog/ovo-cozido-geladeira-tempo-conservacao-seguranca">ovo cozido e conservação</Link> · <Link href="/blog/maionese-caseira-industrializada-ovos-conservacao">maionese caseira ou industrializada</Link> · <Link href="/blog/proteina-no-cafe-da-manha-importa">proteína no café da manhã</Link>.</p>
+          <p>Leia também: <Link href="/blog/ovo-mancha-sangue-pode-comer-descartar">quando uma mancha de sangue exige descarte</Link> · <Link href="/blog/ovo-cozido-geladeira-tempo-conservacao-seguranca">ovo cozido e conservação</Link> · <Link href="/blog/maionese-caseira-industrializada-ovos-conservacao">maionese caseira ou industrializada</Link> · <Link href="/blog/proteina-no-cafe-da-manha-importa">proteína no café da manhã</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Monte refeições que caibam na sua rotina</h2><p>Use o gerador de plano alimentar para obter uma sugestão inicial e organizar refeições e compras. Adapte às suas preferências; alergias, restrições e necessidades clínicas exigem avaliação profissional.</p></div>
