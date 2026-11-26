@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/macarrao-cozido-geladeira-tempo-guardar-reaquecer`, lastModified: new Date('2026-11-26'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/ovo-mancha-sangue-pode-comer-descartar`, lastModified: new Date('2026-11-25'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/feijao-com-espuma-molho-cozimento-estragou`, lastModified: new Date('2026-11-24'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/alimento-vencido-um-dia-pode-comer-validade-seguranca`, lastModified: new Date('2026-11-23'), changeFrequency: 'monthly', priority: 0.8 },

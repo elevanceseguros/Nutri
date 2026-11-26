@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "macarrao-cozido-geladeira-tempo-guardar-reaquecer",
+    "titulo": "Macarrão Cozido na Geladeira: Quanto Tempo Dura e Como Reaquecer",
+    "descricao": "Veja como resfriar, guardar e reaquecer macarrão com segurança, por que o molho muda a conservação e quando é melhor descartar.",
+    "data": "26 de novembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e cozinha",
+    "emoji": "🍝"
+  },
+  {
     "slug": "ovo-mancha-sangue-pode-comer-descartar",
     "titulo": "Ovo com Mancha de Sangue Pode Comer? Quando Usar ou Descartar",
     "descricao": "Entenda por que aparecem pequenos pontos de sangue no ovo, quando uma mancha isolada não indica deterioração e quais alterações exigem descarte.",
