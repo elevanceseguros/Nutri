@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "arroz-caruncho-gorgulho-descartar-evitar-infestacao",
+    "titulo": "Arroz com Caruncho: Pode Lavar e Comer ou Precisa Descartar?",
+    "descricao": "Entenda o que são carunchos e gorgulhos, por que lavar não resolve uma infestação e como descartar, limpar o armário e proteger outros alimentos secos.",
+    "data": "27 de novembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e despensa",
+    "emoji": "🍚"
+  },
+  {
     "slug": "macarrao-cozido-geladeira-tempo-guardar-reaquecer",
     "titulo": "Macarrão Cozido na Geladeira: Quanto Tempo Dura e Como Reaquecer",
     "descricao": "Veja como resfriar, guardar e reaquecer macarrão com segurança, por que o molho muda a conservação e quando é melhor descartar.",
