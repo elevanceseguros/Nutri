@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "lata-aberta-geladeira-pode-guardar-na-lata",
+    "titulo": "Lata Aberta na Geladeira: Pode Guardar o Alimento na Própria Lata?",
+    "descricao": "Entenda quando uma lata aberta pode ir à geladeira, por que transferir o alimento melhora a conservação e como escolher recipiente, prazo e sinais de descarte.",
+    "data": "29 de novembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e segurança",
+    "emoji": "🥫"
+  },
+  {
     "slug": "frango-cozido-rosa-liquido-rosado-esta-cru",
     "titulo": "Frango Cozido Rosa ou com Líquido Rosado: Está Cru? Como Confirmar",
     "descricao": "Entenda por que o frango pode continuar rosado mesmo cozido, por que a cor não basta e como medir a temperatura interna com segurança.",
