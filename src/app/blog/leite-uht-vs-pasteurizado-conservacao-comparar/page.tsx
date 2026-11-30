@@ -52,7 +52,7 @@ export default function Post() {
 <h2>Como decidir no supermercado</h2>
 <p>Escolha primeiro a categoria que atende à sua alimentação; depois avalie conservação, sabor, disponibilidade e desperdício. O UHT pode facilitar a organização de uma despensa. O pasteurizado pode combinar com uma rotina de compras frequentes e refrigeração contínua.</p>
 <p>Intolerância à lactose e alergia ao leite são condições diferentes: não conclua que o tratamento UHT ou a pasteurização resolve qualquer uma delas. Quando há uma restrição diagnosticada, siga a orientação individual e confira a rotulagem específica.</p>
-          <p>Leia também: <Link href="/blog/leite-de-vaca-vs-bebida-vegetal">leite e bebidas vegetais</Link> · <Link href="/blog/iogurte-natural-vs-grego-como-comparar">como comparar iogurtes</Link>.</p>
+          <p>Leia também: <Link href="/blog/leite-talhou-ao-ferver-estragou-pode-usar">o que fazer quando o leite talha ao ferver</Link> · <Link href="/blog/leite-de-vaca-vs-bebida-vegetal">leite e bebidas vegetais</Link> · <Link href="/blog/iogurte-natural-vs-grego-como-comparar">como comparar iogurtes</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Leve as ideias para as refeições da semana</h2>
               <p>Gere uma sugestão de plano alimentar, ajuste às suas preferências e procure orientação profissional quando precisar de uma dieta individual.</p>

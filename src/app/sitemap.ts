@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/leite-talhou-ao-ferver-estragou-pode-usar`, lastModified: new Date('2026-11-30'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/lata-aberta-geladeira-pode-guardar-na-lata`, lastModified: new Date('2026-11-29'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/frango-cozido-rosa-liquido-rosado-esta-cru`, lastModified: new Date('2026-11-28'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/arroz-caruncho-gorgulho-descartar-evitar-infestacao`, lastModified: new Date('2026-11-27'), changeFrequency: 'monthly', priority: 0.8 },

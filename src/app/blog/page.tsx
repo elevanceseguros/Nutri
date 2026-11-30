@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "leite-talhou-ao-ferver-estragou-pode-usar",
+    "titulo": "Leite Talhou ao Ferver: Estragou? Pode Usar ou Precisa Descartar?",
+    "descricao": "Entenda por que o leite pode talhar com calor ou acidez, quando a separação é esperada em uma receita e quais sinais indicam descarte.",
+    "data": "30 de novembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Segurança dos alimentos",
+    "emoji": "🥛"
+  },
+  {
     "slug": "lata-aberta-geladeira-pode-guardar-na-lata",
     "titulo": "Lata Aberta na Geladeira: Pode Guardar o Alimento na Própria Lata?",
     "descricao": "Entenda quando uma lata aberta pode ir à geladeira, por que transferir o alimento melhora a conservação e como escolher recipiente, prazo e sinais de descarte.",
