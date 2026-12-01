@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "iogurte-soro-em-cima-separou-estragou-misturar",
+    "titulo": "Iogurte com Soro em Cima: Estragou? Pode Misturar e Consumir?",
+    "descricao": "Entenda por que o iogurte pode separar soro, quando isso é esperado, como misturar ou escorrer e quais sinais exigem descarte.",
+    "data": "1 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e cozinha",
+    "emoji": "🥣"
+  },
+  {
     "slug": "leite-talhou-ao-ferver-estragou-pode-usar",
     "titulo": "Leite Talhou ao Ferver: Estragou? Pode Usar ou Precisa Descartar?",
     "descricao": "Entenda por que o leite pode talhar com calor ou acidez, quando a separação é esperada em uma receita e quais sinais indicam descarte.",
