@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "leite-pode-congelar-separou-como-descongelar",
+    "titulo": "Leite Pode Ser Congelado? Por Que Separa e Como Descongelar",
+    "descricao": "Veja quando congelar leite pode ajudar, por que a textura pode separar, como deixar espaço na embalagem e como descongelar com segurança.",
+    "data": "2 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e cozinha",
+    "emoji": "🥛"
+  },
+  {
     "slug": "iogurte-soro-em-cima-separou-estragou-misturar",
     "titulo": "Iogurte com Soro em Cima: Estragou? Pode Misturar e Consumir?",
     "descricao": "Entenda por que o iogurte pode separar soro, quando isso é esperado, como misturar ou escorrer e quais sinais exigem descarte.",
