@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "manteiga-fora-geladeira-pode-deixar-conservar-seguranca",
+    "titulo": "Pode Deixar Manteiga Fora da Geladeira? Pote, Calor e Conservação",
+    "descricao": "Entenda por que a resposta depende do rótulo, do tipo de manteiga e da temperatura da cozinha e como separar uma porção sem contaminar o restante.",
+    "data": "3 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e cozinha",
+    "emoji": "🧈"
+  },
+  {
     "slug": "leite-pode-congelar-separou-como-descongelar",
     "titulo": "Leite Pode Ser Congelado? Por Que Separa e Como Descongelar",
     "descricao": "Veja quando congelar leite pode ajudar, por que a textura pode separar, como deixar espaço na embalagem e como descongelar com segurança.",

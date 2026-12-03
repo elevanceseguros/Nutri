@@ -103,6 +103,7 @@ export default function Post() {
 
             <h2>Leia também</h2>
             <ul>
+              <li><Link href="/blog/manteiga-fora-geladeira-pode-deixar-conservar-seguranca">Pode deixar manteiga fora da geladeira?</Link></li>
               <li><Link href="/blog/como-ler-rotulo-de-alimentos">Como ler rótulo de alimentos</Link></li>
               <li><Link href="/blog/gorduras-boas-e-ruins">Gorduras boas e ruins: entenda as diferenças</Link></li>
             </ul>
