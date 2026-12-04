@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "frios-fatiados-geladeira-quanto-duram-conservar-seguranca",
+    "titulo": "Frios Fatiados na Geladeira: Quanto Duram e Como Guardar",
+    "descricao": "Veja como conservar presunto, peito de peru e mortadela fatiados, por que a data da embalagem não vale igual depois de abrir e quem precisa ter cuidado extra.",
+    "data": "4 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Conservação e segurança",
+    "emoji": "🥪"
+  },
+  {
     "slug": "manteiga-fora-geladeira-pode-deixar-conservar-seguranca",
     "titulo": "Pode Deixar Manteiga Fora da Geladeira? Pote, Calor e Conservação",
     "descricao": "Entenda por que a resposta depende do rótulo, do tipo de manteiga e da temperatura da cozinha e como separar uma porção sem contaminar o restante.",
