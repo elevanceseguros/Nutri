@@ -100,7 +100,7 @@ export default function Post() {
             <li>Há um plano para consumir ou congelar a sobra?</li>
           </ul>
 
-          <p>Leia também: <Link href="/blog/macarrao-cozido-geladeira-tempo-guardar-reaquecer">como guardar e reaquecer macarrão cozido</Link> · <Link href="/blog/arroz-feijao-cozidos-guardar-congelar-reaquecer">como guardar, congelar e reaquecer arroz e feijão</Link> · <Link href="/blog/como-montar-marmita-saudavel">como montar marmitas práticas</Link>.</p>
+          <p>Leia também: <Link href="/blog/pizza-geladeira-quanto-tempo-dura-como-reaquecer-seguranca">quanto tempo a pizza dura na geladeira</Link> · <Link href="/blog/macarrao-cozido-geladeira-tempo-guardar-reaquecer">como guardar e reaquecer macarrão cozido</Link> · <Link href="/blog/arroz-feijao-cozidos-guardar-congelar-reaquecer">como guardar, congelar e reaquecer arroz e feijão</Link> · <Link href="/blog/como-montar-marmita-saudavel">como montar marmitas práticas</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Planeje refeições que cabem na sua rotina</h2><p>Gere uma sugestão inicial e procure orientação profissional para necessidades, restrições ou condições individuais.</p></div>

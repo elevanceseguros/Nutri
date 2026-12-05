@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "pizza-geladeira-quanto-tempo-dura-como-reaquecer-seguranca",
+    "titulo": "Pizza na Geladeira: Quanto Tempo Dura e Como Reaquecer com Segurança",
+    "descricao": "Veja por quanto tempo guardar pizza pronta, quando refrigerar, como congelar e por que aquecer não recupera uma sobra mantida de forma inadequada.",
+    "data": "5 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Sobras e segurança",
+    "emoji": "🍕"
+  },
+  {
     "slug": "frios-fatiados-geladeira-quanto-duram-conservar-seguranca",
     "titulo": "Frios Fatiados na Geladeira: Quanto Duram e Como Guardar",
     "descricao": "Veja como conservar presunto, peito de peru e mortadela fatiados, por que a data da embalagem não vale igual depois de abrir e quem precisa ter cuidado extra.",
