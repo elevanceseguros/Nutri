@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca`, lastModified: new Date('2026-12-06'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/pizza-geladeira-quanto-tempo-dura-como-reaquecer-seguranca`, lastModified: new Date('2026-12-05'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/frios-fatiados-geladeira-quanto-duram-conservar-seguranca`, lastModified: new Date('2026-12-04'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/manteiga-fora-geladeira-pode-deixar-conservar-seguranca`, lastModified: new Date('2026-12-03'), changeFrequency: 'monthly', priority: 0.8 },

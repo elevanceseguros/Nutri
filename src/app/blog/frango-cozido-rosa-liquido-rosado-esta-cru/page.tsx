@@ -109,7 +109,7 @@ export default function Post() {
             <li>Não deixe frango parcialmente cozido esperando fora da geladeira.</li>
           </ul>
 
-          <p>Leia também: <Link href="/blog/frango-cru-lavar-ou-nao-seguranca-cozinha">por que não lavar frango cru</Link> · <Link href="/blog/carne-marinada-geladeira-tempo-reutilizar-marinada">como marinar carne com segurança</Link> · <Link href="/blog/como-descongelar-carne-geladeira-microondas">como descongelar carne</Link> · <Link href="/blog/macarrao-cozido-geladeira-tempo-guardar-reaquecer">como guardar e reaquecer sobras</Link>.</p>
+          <p>Leia também: <Link href="/blog/frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca">como guardar e reaquecer frango assado</Link> · <Link href="/blog/frango-cru-lavar-ou-nao-seguranca-cozinha">por que não lavar frango cru</Link> · <Link href="/blog/carne-marinada-geladeira-tempo-reutilizar-marinada">como marinar carne com segurança</Link> · <Link href="/blog/como-descongelar-carne-geladeira-microondas">como descongelar carne</Link>.</p>
 
           <section className={styles.premiumBanner} aria-label="Criar plano alimentar" data-cta="final">
             <div className={styles.premiumHeader}>

@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca",
+    "titulo": "Frango Assado na Geladeira: Quanto Tempo Dura e Como Reaquecer com Segurança",
+    "descricao": "Veja quando refrigerar frango assado, por quanto tempo guardar, como congelar e por que reaquecer não torna segura uma sobra mal conservada.",
+    "data": "6 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Sobras e segurança",
+    "emoji": "🍗"
+  },
+  {
     "slug": "pizza-geladeira-quanto-tempo-dura-como-reaquecer-seguranca",
     "titulo": "Pizza na Geladeira: Quanto Tempo Dura e Como Reaquecer com Segurança",
     "descricao": "Veja por quanto tempo guardar pizza pronta, quando refrigerar, como congelar e por que aquecer não recupera uma sobra mantida de forma inadequada.",
