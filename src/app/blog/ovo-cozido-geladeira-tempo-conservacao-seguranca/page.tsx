@@ -90,7 +90,7 @@ export default function Post() {
             <li>Ao transportar, mantenha frio.</li>
           </ol>
 
-          <p>Leia também: <Link href="/blog/como-guardar-ovos-geladeira-lavagem-seguranca">como guardar ovos crus</Link> · <Link href="/blog/lancheira-infantil-saudavel-pratica-segura">como organizar uma lancheira segura</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar sobras com segurança</Link>.</p>
+          <p>Leia também: <Link href="/blog/ovo-mexido-geladeira-quanto-tempo-dura-reaquecer">como guardar e reaquecer ovos mexidos</Link> · <Link href="/blog/como-guardar-ovos-geladeira-lavagem-seguranca">como guardar ovos crus</Link> · <Link href="/blog/lancheira-infantil-saudavel-pratica-segura">como organizar uma lancheira segura</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar sobras com segurança</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Planeje refeições práticas para a sua rotina</h2><p>Gere uma sugestão inicial e procure orientação profissional para necessidades, restrições ou condições individuais.</p></div>

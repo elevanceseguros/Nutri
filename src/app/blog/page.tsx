@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "ovo-mexido-geladeira-quanto-tempo-dura-reaquecer",
+    "titulo": "Ovo Mexido na Geladeira: Quanto Tempo Dura e Como Reaquecer",
+    "descricao": "Veja quando refrigerar ovos mexidos, por quanto tempo guardar, como reaquecer e por que textura, cheiro e aparência não substituem o controle de tempo e temperatura.",
+    "data": "7 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Sobras e segurança",
+    "emoji": "🍳"
+  },
+  {
     "slug": "frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca",
     "titulo": "Frango Assado na Geladeira: Quanto Tempo Dura e Como Reaquecer com Segurança",
     "descricao": "Veja quando refrigerar frango assado, por quanto tempo guardar, como congelar e por que reaquecer não torna segura uma sobra mal conservada.",
