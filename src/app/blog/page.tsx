@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "carne-assada-geladeira-quanto-tempo-dura-reaquecer",
+    "titulo": "Carne Assada na Geladeira: Quanto Tempo Dura e Como Reaquecer",
+    "descricao": "Veja quando refrigerar carne assada, por quanto tempo guardar, como reaquecer sem deixar o centro frio e por que cheiro e aparência não comprovam segurança.",
+    "data": "8 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Sobras e segurança",
+    "emoji": "🥩"
+  },
+  {
     "slug": "ovo-mexido-geladeira-quanto-tempo-dura-reaquecer",
     "titulo": "Ovo Mexido na Geladeira: Quanto Tempo Dura e Como Reaquecer",
     "descricao": "Veja quando refrigerar ovos mexidos, por quanto tempo guardar, como reaquecer e por que textura, cheiro e aparência não substituem o controle de tempo e temperatura.",

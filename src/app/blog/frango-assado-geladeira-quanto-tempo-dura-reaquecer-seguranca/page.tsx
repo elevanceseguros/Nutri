@@ -84,7 +84,7 @@ export default function Post() {
           <h2>Resumo prático</h2>
           <ol><li>Refrigere em até duas horas, ou uma hora sob calor intenso.</li><li>Divida em recipientes rasos, limpos e fechados.</li><li>Mantenha a geladeira a 4 °C ou menos.</li><li>Consuma em 3 a 4 dias ou congele antes.</li><li>Reaqueça apenas a porção necessária a 74 °C no centro.</li><li>Não use reaquecimento para recuperar alimento mal conservado.</li><li>Marque a data e descarte quando o histórico for inseguro.</li></ol>
 
-          <p>Leia também: <Link href="/blog/frango-cozido-rosa-liquido-rosado-esta-cru">como confirmar se o frango está cozido</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar sobras</Link> · <Link href="/blog/pizza-geladeira-quanto-tempo-dura-como-reaquecer-seguranca">como guardar e reaquecer pizza</Link> · <Link href="/blog/como-descongelar-carne-geladeira-microondas">como descongelar carne</Link>.</p>
+          <p>Leia também: <Link href="/blog/carne-assada-geladeira-quanto-tempo-dura-reaquecer">como guardar carne assada</Link> · <Link href="/blog/frango-cozido-rosa-liquido-rosado-esta-cru">como confirmar se o frango está cozido</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar sobras</Link> · <Link href="/blog/pizza-geladeira-quanto-tempo-dura-como-reaquecer-seguranca">como guardar e reaquecer pizza</Link> · <Link href="/blog/como-descongelar-carne-geladeira-microondas">como descongelar carne</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final"><div className={styles.premiumHeader}>
             <h2>Planeje porções e refeições para reduzir desperdício</h2>
