@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "peixe-cozido-geladeira-quanto-tempo-dura-reaquecer",
+    "titulo": "Peixe Cozido na Geladeira: Quanto Tempo Dura e Como Reaquecer",
+    "descricao": "Veja quando refrigerar peixe cozido, por quanto tempo guardar, como reaquecer sem ressecar e por que cheiro e aparência não comprovam segurança.",
+    "data": "9 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Sobras e segurança",
+    "emoji": "🐟"
+  },
+  {
     "slug": "carne-assada-geladeira-quanto-tempo-dura-reaquecer",
     "titulo": "Carne Assada na Geladeira: Quanto Tempo Dura e Como Reaquecer",
     "descricao": "Veja quando refrigerar carne assada, por quanto tempo guardar, como reaquecer sem deixar o centro frio e por que cheiro e aparência não comprovam segurança.",

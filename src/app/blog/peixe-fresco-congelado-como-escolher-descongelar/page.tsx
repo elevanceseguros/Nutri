@@ -74,7 +74,7 @@ export default function Post() {
             <li>Vou preparar quando e tenho espaço para conservar?</li>
             <li>O preço por quilo continua vantajoso depois de considerar pele, espinhas e cobertura?</li>
           </ul>
-          <p>Leia também: <Link href="/blog/como-descongelar-carne-geladeira-microondas">como descongelar alimentos com segurança</Link> · <Link href="/blog/sardinha-vs-atum-lata-como-escolher">como comparar sardinha e atum em lata</Link>.</p>
+          <p>Leia também: <Link href="/blog/peixe-cozido-geladeira-quanto-tempo-dura-reaquecer">como guardar e reaquecer peixe cozido</Link> · <Link href="/blog/como-descongelar-carne-geladeira-microondas">como descongelar alimentos com segurança</Link> · <Link href="/blog/sardinha-vs-atum-lata-como-escolher">como comparar sardinha e atum em lata</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Inclua refeições práticas no seu planejamento</h2>
               <p>Gere uma sugestão de plano alimentar, adapte preparações às suas preferências e procure orientação profissional quando precisar de uma estratégia individual.</p>
