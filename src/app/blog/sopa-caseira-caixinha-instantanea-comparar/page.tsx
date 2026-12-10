@@ -68,7 +68,7 @@ export default function Post() {
             <li>O sódio e os ingredientes fazem sentido no conjunto do dia?</li>
             <li>Consigo complementar ou preparar uma quantidade maior para congelar?</li>
           </ul>
-          <p>Leia também: <Link href="/blog/como-ler-rotulo-de-alimentos">como ler o rótulo dos alimentos</Link> · <Link href="/blog/temperos-prontos-naturais-sodio-como-comparar">como comparar temperos e sódio</Link>.</p>
+          <p>Leia também: <Link href="/blog/sopa-geladeira-quanto-tempo-dura-congelar-reaquecer">quanto tempo a sopa dura na geladeira e como reaquecer</Link> · <Link href="/blog/como-ler-rotulo-de-alimentos">como ler o rótulo dos alimentos</Link> · <Link href="/blog/temperos-prontos-naturais-sodio-como-comparar">como comparar temperos e sódio</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Planeje refeições práticas sem depender de regras rígidas</h2>
               <p>Gere uma sugestão de plano alimentar, adapte preparações e horários às suas preferências e busque orientação profissional quando precisar de uma estratégia individual.</p>

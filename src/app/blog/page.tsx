@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "sopa-geladeira-quanto-tempo-dura-congelar-reaquecer",
+    "titulo": "Sopa na Geladeira: Quanto Tempo Dura, Como Congelar e Reaquecer",
+    "descricao": "Veja quando refrigerar sopa, por quanto tempo guardar, como congelar em porções e como reaquecer sem deixar pontos frios.",
+    "data": "10 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Sobras e segurança",
+    "emoji": "🍲"
+  },
+  {
     "slug": "peixe-cozido-geladeira-quanto-tempo-dura-reaquecer",
     "titulo": "Peixe Cozido na Geladeira: Quanto Tempo Dura e Como Reaquecer",
     "descricao": "Veja quando refrigerar peixe cozido, por quanto tempo guardar, como reaquecer sem ressecar e por que cheiro e aparência não comprovam segurança.",
