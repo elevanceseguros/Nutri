@@ -80,7 +80,7 @@ export default function Post() {
           <h2>Resumo prático</h2>
           <ol><li>Refrigere em até duas horas, ou uma hora em calor intenso.</li><li>Guarde em recipiente limpo e fechado.</li><li>Mantenha a geladeira a 4 °C ou menos.</li><li>Consuma em 3 a 4 dias ou congele antes.</li><li>Reaqueça a porção a 74 °C no centro.</li><li>Não use aquecimento para recuperar pizza mal conservada.</li><li>Na dúvida sobre tempo ou temperatura, descarte.</li></ol>
 
-          <p>Leia também: <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar sobras com segurança</Link> · <Link href="/blog/macarrao-cozido-geladeira-tempo-guardar-reaquecer">como guardar e reaquecer macarrão</Link> · <Link href="/blog/marmita-fora-geladeira-bolsa-termica-seguranca">quanto tempo a marmita pode ficar fora</Link> · <Link href="/blog/alimento-com-mofo-cortar-ou-descartar-seguranca">quando o mofo exige descarte</Link>.</p>
+          <p>Leia também: <Link href="/blog/lasanha-geladeira-quanto-tempo-dura-congelar-reaquecer">como guardar, congelar e reaquecer lasanha</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar sobras com segurança</Link> · <Link href="/blog/macarrao-cozido-geladeira-tempo-guardar-reaquecer">como guardar e reaquecer macarrão</Link> · <Link href="/blog/marmita-fora-geladeira-bolsa-termica-seguranca">quanto tempo a marmita pode ficar fora</Link> · <Link href="/blog/alimento-com-mofo-cortar-ou-descartar-seguranca">quando o mofo exige descarte</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final"><div className={styles.premiumHeader}>
             <h2>Planeje porções e refeições para reduzir desperdício</h2>
