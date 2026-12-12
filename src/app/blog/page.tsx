@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "salpicao-geladeira-quanto-tempo-dura-congelar-seguranca",
+    "titulo": "Salpicão na Geladeira: Quanto Tempo Dura e Pode Congelar?",
+    "descricao": "Veja quando refrigerar salpicão, por quanto tempo guardar, por que os ingredientes mudam a textura e quando é mais seguro descartar.",
+    "data": "12 de dezembro de 2026",
+    "tempo": "8 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🥗"
+  },
+  {
     "slug": "lasanha-geladeira-quanto-tempo-dura-congelar-reaquecer",
     "titulo": "Lasanha na Geladeira: Quanto Tempo Dura, Como Congelar e Reaquecer",
     "descricao": "Veja quando refrigerar lasanha, por quanto tempo guardar, como congelar em porções e como reaquecer sem deixar o centro frio.",
