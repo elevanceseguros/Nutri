@@ -82,7 +82,7 @@ export default function Post() {
           <h2>Resumo prático</h2>
           <ol><li>Use ingredientes dentro da validade e com histórico conhecido.</li><li>Resfrie o frango cozido e mantenha os componentes refrigerados.</li><li>Leve à mesa porções pequenas e mantenha a reserva fria.</li><li>Refrigere em até duas horas, ou uma hora sob calor intenso.</li><li>Guarde abaixo de 4 °C e consuma, de forma conservadora, em até três dias.</li><li>Congele apenas enquanto o histórico ainda for seguro, sabendo que a textura pode piorar.</li><li>Descarte quando tempo ou temperatura forem incertos.</li></ol>
 
-          <p>Leia também: <Link href="/blog/maionese-caseira-industrializada-ovos-conservacao">maionese caseira ou industrializada</Link> · <Link href="/blog/frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca">como guardar frango assado</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar comida pronta</Link> · <Link href="/blog/marmita-fora-geladeira-bolsa-termica-seguranca">como transportar preparações refrigeradas</Link>.</p>
+          <p>Leia também: <Link href="/blog/peru-natal-descongelar-temperatura-geladeira-seguranca">como descongelar e assar o peru</Link> · <Link href="/blog/maionese-caseira-industrializada-ovos-conservacao">maionese caseira ou industrializada</Link> · <Link href="/blog/frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca">como guardar frango assado</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar comida pronta</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final"><div className={styles.premiumHeader}>
             <h2>Planeje refeições práticas para a sua rotina</h2>
