@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/pave-natal-geladeira-quanto-tempo-dura-congelar-seguranca`, lastModified: new Date('2026-12-14'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/peru-natal-descongelar-temperatura-geladeira-seguranca`, lastModified: new Date('2026-12-13'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/salpicao-geladeira-quanto-tempo-dura-congelar-seguranca`, lastModified: new Date('2026-12-12'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/lasanha-geladeira-quanto-tempo-dura-congelar-reaquecer`, lastModified: new Date('2026-12-11'), changeFrequency: 'monthly', priority: 0.8 },

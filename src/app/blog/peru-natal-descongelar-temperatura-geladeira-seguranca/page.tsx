@@ -84,7 +84,7 @@ export default function Post() {
           <h2>Resumo prático</h2>
           <ol><li>Calcule o descongelamento pelo peso e comece com antecedência.</li><li>Descongele na geladeira abaixo de 5 °C ou use método controlado com cozimento imediato.</li><li>Não lave a ave crua.</li><li>Evite contato entre líquidos crus e alimentos prontos.</li><li>Confirme cerca de 74 °C nos pontos indicados com termômetro.</li><li>Prefira preparar o recheio separadamente.</li><li>Mantenha quente acima de 60 °C até servir.</li><li>Desosse, porcione e refrigere as sobras rapidamente.</li></ol>
 
-          <p>Leia também: <Link href="/blog/salpicao-geladeira-quanto-tempo-dura-congelar-seguranca">como guardar salpicão</Link> · <Link href="/blog/frango-cru-lavar-ou-nao-seguranca-cozinha">por que não lavar aves cruas</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar comida pronta</Link> · <Link href="/blog/frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca">como conservar aves assadas</Link>.</p>
+          <p>Leia também: <Link href="/blog/pave-natal-geladeira-quanto-tempo-dura-congelar-seguranca">como guardar pavê</Link> · <Link href="/blog/salpicao-geladeira-quanto-tempo-dura-congelar-seguranca">como guardar salpicão</Link> · <Link href="/blog/frango-cru-lavar-ou-nao-seguranca-cozinha">por que não lavar aves cruas</Link> · <Link href="/blog/comida-quente-geladeira-resfriar-sobras-seguranca">como resfriar comida pronta</Link> · <Link href="/blog/frango-assado-geladeira-quanto-tempo-dura-reaquecer-seguranca">como conservar aves assadas</Link>.</p>
 
           <section className={styles.premiumBanner} data-cta="final"><div className={styles.premiumHeader}>
             <h2>Planeje refeições práticas para a sua rotina</h2>

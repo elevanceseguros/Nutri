@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "pave-natal-geladeira-quanto-tempo-dura-congelar-seguranca",
+    "titulo": "Pavê na Geladeira: Quanto Tempo Dura e Pode Congelar?",
+    "descricao": "Veja como preparar, servir e guardar pavê com segurança, por quanto tempo refrigerar e o que muda ao congelar a sobremesa.",
+    "data": "14 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🍮"
+  },
+  {
     "slug": "peru-natal-descongelar-temperatura-geladeira-seguranca",
     "titulo": "Peru de Natal: Como Descongelar, Assar e Guardar com Segurança",
     "descricao": "Veja quanto tempo reservar para descongelar o peru, como medir a temperatura interna e como refrigerar as sobras da ceia.",
