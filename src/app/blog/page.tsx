@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "rabanada-geladeira-quanto-tempo-dura-guardar-reaquecer",
+    "titulo": "Rabanada na Geladeira: Quanto Tempo Dura e Como Reaquecer?",
+    "descricao": "Veja como preparar, servir, refrigerar e reaquecer rabanadas com segurança sem confundir textura, cheiro e prazo de conservação.",
+    "data": "15 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🍞"
+  },
+  {
     "slug": "pave-natal-geladeira-quanto-tempo-dura-congelar-seguranca",
     "titulo": "Pavê na Geladeira: Quanto Tempo Dura e Pode Congelar?",
     "descricao": "Veja como preparar, servir e guardar pavê com segurança, por quanto tempo refrigerar e o que muda ao congelar a sobremesa.",
