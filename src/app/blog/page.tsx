@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "tender-natal-como-preparar-guardar-reaquecer-seguranca",
+    "titulo": "Tender de Natal: Como Preparar, Guardar e Reaquecer com Segurança",
+    "descricao": "Veja como interpretar o rótulo do tender, aquecer por igual, servir com segurança e conservar as sobras da ceia.",
+    "data": "16 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🍖"
+  },
+  {
     "slug": "rabanada-geladeira-quanto-tempo-dura-guardar-reaquecer",
     "titulo": "Rabanada na Geladeira: Quanto Tempo Dura e Como Reaquecer?",
     "descricao": "Veja como preparar, servir, refrigerar e reaquecer rabanadas com segurança sem confundir textura, cheiro e prazo de conservação.",
