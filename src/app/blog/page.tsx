@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "farofa-natal-bacon-ovos-como-guardar-reaquecer-seguranca",
+    "titulo": "Farofa de Natal com Bacon e Ovos: Como Guardar e Reaquecer com Segurança",
+    "descricao": "Veja como preparar, servir, refrigerar, congelar e reaquecer farofa de Natal com ingredientes perecíveis sem perder o controle de tempo e temperatura.",
+    "data": "17 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🥓"
+  },
+  {
     "slug": "tender-natal-como-preparar-guardar-reaquecer-seguranca",
     "titulo": "Tender de Natal: Como Preparar, Guardar e Reaquecer com Segurança",
     "descricao": "Veja como interpretar o rótulo do tender, aquecer por igual, servir com segurança e conservar as sobras da ceia.",
