@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "arroz-a-grega-natal-como-guardar-reaquecer-seguranca",
+    "titulo": "Arroz à Grega de Natal: Como Guardar e Reaquecer com Segurança",
+    "descricao": "Veja como preparar, servir, resfriar, refrigerar, congelar e reaquecer arroz à grega sem deixar a sobra horas na mesa.",
+    "data": "18 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🍚"
+  },
+  {
     "slug": "farofa-natal-bacon-ovos-como-guardar-reaquecer-seguranca",
     "titulo": "Farofa de Natal com Bacon e Ovos: Como Guardar e Reaquecer com Segurança",
     "descricao": "Veja como preparar, servir, refrigerar, congelar e reaquecer farofa de Natal com ingredientes perecíveis sem perder o controle de tempo e temperatura.",
