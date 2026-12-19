@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/salada-maionese-natal-quanto-tempo-fora-geladeira-seguranca`, lastModified: new Date('2026-12-19'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/arroz-a-grega-natal-como-guardar-reaquecer-seguranca`, lastModified: new Date('2026-12-18'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/farofa-natal-bacon-ovos-como-guardar-reaquecer-seguranca`, lastModified: new Date('2026-12-17'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/tender-natal-como-preparar-guardar-reaquecer-seguranca`, lastModified: new Date('2026-12-16'), changeFrequency: 'monthly', priority: 0.8 },

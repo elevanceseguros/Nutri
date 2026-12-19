@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "salada-maionese-natal-quanto-tempo-fora-geladeira-seguranca",
+    "titulo": "Salada de Maionese no Natal: Quanto Tempo Pode Ficar Fora da Geladeira?",
+    "descricao": "Veja como preparar, servir e guardar salada de maionese com batata sem perder o controle de tempo, temperatura e ingredientes.",
+    "data": "19 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🥔"
+  },
+  {
     "slug": "arroz-a-grega-natal-como-guardar-reaquecer-seguranca",
     "titulo": "Arroz à Grega de Natal: Como Guardar e Reaquecer com Segurança",
     "descricao": "Veja como preparar, servir, resfriar, refrigerar, congelar e reaquecer arroz à grega sem deixar a sobra horas na mesa.",
