@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "geladeira-lotada-natal-organizar-ceia-sobras-seguranca",
+    "titulo": "Geladeira Lotada no Natal: Como Organizar a Ceia e as Sobras com Segurança",
+    "descricao": "Veja como abrir espaço, distribuir alimentos, evitar contaminação cruzada e refrigerar a ceia sem bloquear a circulação do ar frio.",
+    "data": "20 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🧊"
+  },
+  {
     "slug": "salada-maionese-natal-quanto-tempo-fora-geladeira-seguranca",
     "titulo": "Salada de Maionese no Natal: Quanto Tempo Pode Ficar Fora da Geladeira?",
     "descricao": "Veja como preparar, servir e guardar salada de maionese com batata sem perder o controle de tempo, temperatura e ingredientes.",
