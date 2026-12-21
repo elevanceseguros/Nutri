@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "frutas-ceia-natal-higienizar-cortar-guardar-seguranca",
+    "titulo": "Frutas da Ceia de Natal: Como Higienizar, Cortar e Guardar com Segurança",
+    "descricao": "Veja quando lavar, como sanitizar, secar, cortar e refrigerar uvas, morangos, melão e outras frutas servidas na ceia.",
+    "data": "21 de dezembro de 2026",
+    "tempo": "9 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🍇"
+  },
+  {
     "slug": "geladeira-lotada-natal-organizar-ceia-sobras-seguranca",
     "titulo": "Geladeira Lotada no Natal: Como Organizar a Ceia e as Sobras com Segurança",
     "descricao": "Veja como abrir espaço, distribuir alimentos, evitar contaminação cruzada e refrigerar a ceia sem bloquear a circulação do ar frio.",
