@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "tabua-frios-natal-montar-servir-repor-seguranca",
+    "titulo": "Tábua de Frios no Natal: Como Montar, Servir e Repor com Segurança",
+    "descricao": "Organize queijos, presunto, salame, patês, frutas e acompanhamentos com controle de refrigeração, utensílios e tempo na mesa.",
+    "data": "22 de dezembro de 2026",
+    "tempo": "10 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🧀"
+  },
+  {
     "slug": "frutas-ceia-natal-higienizar-cortar-guardar-seguranca",
     "titulo": "Frutas da Ceia de Natal: Como Higienizar, Cortar e Guardar com Segurança",
     "descricao": "Veja quando lavar, como sanitizar, secar, cortar e refrigerar uvas, morangos, melão e outras frutas servidas na ceia.",

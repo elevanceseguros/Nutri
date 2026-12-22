@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/tabua-frios-natal-montar-servir-repor-seguranca`, lastModified: new Date('2026-12-22'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/frutas-ceia-natal-higienizar-cortar-guardar-seguranca`, lastModified: new Date('2026-12-21'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/geladeira-lotada-natal-organizar-ceia-sobras-seguranca`, lastModified: new Date('2026-12-20'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/salada-maionese-natal-quanto-tempo-fora-geladeira-seguranca`, lastModified: new Date('2026-12-19'), changeFrequency: 'monthly', priority: 0.8 },
