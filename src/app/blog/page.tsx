@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "ceia-natal-fora-casa-transportar-comida-quente-fria-seguranca",
+    "titulo": "Ceia de Natal Fora de Casa: Como Transportar Comida Quente e Fria com Segurança",
+    "descricao": "Organize recipientes, caixa térmica, gelo, tempo de viagem e chegada para transportar pratos da ceia sem perder o controle de temperatura.",
+    "data": "23 de dezembro de 2026",
+    "tempo": "10 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🧊"
+  },
+  {
     "slug": "tabua-frios-natal-montar-servir-repor-seguranca",
     "titulo": "Tábua de Frios no Natal: Como Montar, Servir e Repor com Segurança",
     "descricao": "Organize queijos, presunto, salame, patês, frutas e acompanhamentos com controle de refrigeração, utensílios e tempo na mesa.",
