@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "reaquecer-sobras-ceia-forno-micro-ondas-panela",
+    "titulo": "Como Reaquecer as Sobras da Ceia: Forno, Micro-ondas ou Panela?",
+    "descricao": "Escolha o método para cada prato, evite pontos frios e saiba quando o reaquecimento não resolve.",
+    "data": "24 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🍽️"
+  },
+  {
     "slug": "ceia-natal-fora-casa-transportar-comida-quente-fria-seguranca",
     "titulo": "Ceia de Natal Fora de Casa: Como Transportar Comida Quente e Fria com Segurança",
     "descricao": "Organize recipientes, caixa térmica, gelo, tempo de viagem e chegada para transportar pratos da ceia sem perder o controle de temperatura.",

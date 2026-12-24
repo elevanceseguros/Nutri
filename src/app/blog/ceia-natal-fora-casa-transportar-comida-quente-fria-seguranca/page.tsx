@@ -65,6 +65,7 @@ export default function Post() {
           <p>Reaquecer corrige a temperatura de um alimento que foi conservado corretamente; não torna segura uma preparação que passou tempo excessivo na zona entre 5 °C e 60 °C.</p>
 
           <h2>E na volta para casa?</h2>
+          <p>Se a comida voltou sob refrigeração adequada, veja <Link href="/blog/reaquecer-sobras-ceia-forno-micro-ondas-panela">como reaquecer as sobras da ceia sem deixar o centro frio</Link>.</p>
           <p>O tempo da ceia, somado ao transporte de ida e de volta, conta no mesmo histórico. Não leve embora perecíveis que permaneceram por tempo excessivo na mesa ou cujo tempo seja desconhecido. Separe sobras ainda seguras em recipientes rasos, resfrie prontamente e transporte novamente sob controle de temperatura.</p>
           <ul><li>Não misture sobra servida com alimento que permaneceu refrigerado.</li><li>Não use o frio da madrugada como substituto de geladeira.</li><li>Não deixe a caixa térmica para descarregar no dia seguinte.</li><li>Ao chegar, refrigere ou congele conforme a preparação e o histórico.</li><li>Reaqueça apenas a porção que será consumida.</li></ul>
 
