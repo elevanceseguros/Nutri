@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/agua-aromatizada-frutas-como-fazer-conservar`, lastModified: new Date('2026-12-25'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/reaquecer-sobras-ceia-forno-micro-ondas-panela`, lastModified: new Date('2026-12-24'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/ceia-natal-fora-casa-transportar-comida-quente-fria-seguranca`, lastModified: new Date('2026-12-23'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/tabua-frios-natal-montar-servir-repor-seguranca`, lastModified: new Date('2026-12-22'), changeFrequency: 'monthly', priority: 0.8 },

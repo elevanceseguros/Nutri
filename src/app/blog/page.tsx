@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "agua-aromatizada-frutas-como-fazer-conservar",
+    "titulo": "Água Aromatizada com Frutas: Como Fazer e Conservar no Calor",
+    "descricao": "Monte uma jarra com frutas e ervas, mantenha a bebida gelada e saiba quando descartar o que sobrou.",
+    "data": "25 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Bebidas e conservação",
+    "emoji": "🍋"
+  },
+  {
     "slug": "reaquecer-sobras-ceia-forno-micro-ondas-panela",
     "titulo": "Como Reaquecer as Sobras da Ceia: Forno, Micro-ondas ou Panela?",
     "descricao": "Escolha o método para cada prato, evite pontos frios e saiba quando o reaquecimento não resolve.",
