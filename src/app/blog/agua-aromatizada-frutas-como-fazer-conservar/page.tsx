@@ -61,7 +61,7 @@ export default function Post() {
       </article>
       <footer className={styles.footer}>
         <p>Este conteúdo é educativo e não substitui avaliação de nutricionista, médico, autoridade sanitária ou orientação do fabricante. Não é diagnóstico nem prescrição individual.</p>
-        <p>Fontes consultadas em 25/12/2026: <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/ceias-de-fim-de-ano-dicas-da-anvisa-para-evitar-problemas-com-a-comida-e-ter-uma-noite-feliz">Anvisa — higiene e conservação</a>; <a href="https://dinnertonight.tamu.edu/infused-water/">Texas A&amp;M AgriLife Extension — preparo de água aromatizada</a>; <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/keep-food-safe-food-safety-basics">USDA — tempo fora de refrigeração</a>.</p>
+        <p>Fontes consultadas em 25/12/2026: <a href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/ceias-de-fim-de-ano-dicas-da-anvisa-para-evitar-problemas-com-a-comida-e-ter-uma-noite-feliz">Anvisa — higiene e conservação</a>; <a href="https://dinnertonight.tamu.edu/infused-water/">Texas A&amp;M AgriLife Extension — preparo de água aromatizada</a>; <a href="https://ask.fsis.usda.gov/article/How-do-I-handle-leftovers-safely">USDA — referência de tempo para perecíveis</a>.</p>
       </footer>
     </main>
   );
