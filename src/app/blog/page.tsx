@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "picole-caseiro-frutas-agua-iogurte-congelar",
+    "titulo": "Picolé Caseiro de Frutas: Como Fazer com Água ou Iogurte",
+    "descricao": "Compare duas bases, ajuste a textura e veja como preparar e congelar picolés de fruta com cuidado.",
+    "data": "26 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Cozinha e verão",
+    "emoji": "🍓"
+  },
+  {
     "slug": "agua-aromatizada-frutas-como-fazer-conservar",
     "titulo": "Água Aromatizada com Frutas: Como Fazer e Conservar no Calor",
     "descricao": "Monte uma jarra com frutas e ervas, mantenha a bebida gelada e saiba quando descartar o que sobrou.",

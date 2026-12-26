@@ -52,6 +52,7 @@ export default function Post() {
           <h2>Água aromatizada é “detox”?</h2>
           <p>O objetivo aqui é mudar o sabor da água. Não precisa tomar em jejum, substituir uma refeição ou usar a bebida para compensar a ceia. Se você prefere água pura, não há motivo para adicionar frutas. Se existe orientação profissional sobre ingestão de líquidos, mantenha essa orientação.</p>
           <p>Leia também: <Link href="/blog/frutas-ceia-natal-higienizar-cortar-guardar-seguranca">como higienizar, cortar e guardar frutas</Link> e <Link href="/blog/agua-com-gas-faz-mal">o que muda entre água com e sem gás</Link>.</p>
+          <p>Prefere uma sobremesa gelada? Veja <Link href="/blog/picole-caseiro-frutas-agua-iogurte-congelar">como fazer picolé caseiro de frutas com água ou iogurte</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Planeje refeições que cabem na sua rotina</h2><p>Gere uma sugestão de plano alimentar e adapte as refeições aos ingredientes que você tem em casa e às suas preferências.</p></div>
             <Link className={styles.premiumBtn} href="/">Gerar meu plano alimentar</Link>
