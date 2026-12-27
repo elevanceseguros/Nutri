@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "gelo-para-bebidas-gelo-caixa-termica-como-separar",
+    "titulo": "Gelo para Bebidas e para Caixa Térmica: Por Que Separar?",
+    "descricao": "Organize o gelo para servir no copo e para resfriar embalagens, da compra até o fim do passeio.",
+    "data": "27 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Cozinha e verão",
+    "emoji": "🧊"
+  },
+  {
     "slug": "picole-caseiro-frutas-agua-iogurte-congelar",
     "titulo": "Picolé Caseiro de Frutas: Como Fazer com Água ou Iogurte",
     "descricao": "Compare duas bases, ajuste a textura e veja como preparar e congelar picolés de fruta com cuidado.",
