@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "lentilha-ano-novo-preparar-vespera-servir-sobras",
+    "titulo": "Lentilha de Ano-Novo: Como Preparar na Véspera e Guardar as Sobras",
+    "descricao": "Organize a lentilha para a virada: resfrie em porções, escolha como servir e guarde as sobras com segurança.",
+    "data": "28 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Ceia e segurança",
+    "emoji": "🥣"
+  },
+  {
     "slug": "gelo-para-bebidas-gelo-caixa-termica-como-separar",
     "titulo": "Gelo para Bebidas e para Caixa Térmica: Por Que Separar?",
     "descricao": "Organize o gelo para servir no copo e para resfriar embalagens, da compra até o fim do passeio.",

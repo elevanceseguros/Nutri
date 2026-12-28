@@ -84,6 +84,7 @@ export default function Post() {
             <li>Escolha a textura adequada para a receita.</li>
           </ul>
           <p>Leia também: <Link href="/blog/grao-de-bico-seco-vs-conserva-como-usar">como comparar grão-de-bico seco e em conserva</Link> · <Link href="/blog/feijao-preto-carioca-branco-diferencas">diferenças entre tipos de feijão</Link>.</p>
+          <p>Vai servir na virada? Veja <Link href="/blog/lentilha-ano-novo-preparar-vespera-servir-sobras">como preparar a lentilha de Ano-Novo na véspera e conservar as sobras</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Inclua leguminosas no planejamento da semana</h2>
               <p>Gere uma sugestão de plano alimentar, adapte preparos à sua rotina e procure orientação profissional quando precisar de uma estratégia individual.</p>
