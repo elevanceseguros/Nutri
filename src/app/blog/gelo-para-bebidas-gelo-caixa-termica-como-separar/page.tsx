@@ -50,6 +50,7 @@ export default function Post() {
           <h2>O que fazer com a sobra</h2>
           <p>Se o gelo entrou em contato com água do fundo da caixa, embalagens ou utensílios sujos, descarte. Não reutilize a água do degelo em bebidas ou no preparo de alimentos. Se há dúvida sobre a origem ou a manipulação do gelo, sirva a bebida sem gelo. Isso é diferente de abrir um pote limpo que permaneceu fechado e protegido durante o passeio.</p>
           <p>Quer variar o que vai servir? Veja <Link href="/blog/agua-aromatizada-frutas-como-fazer-conservar">como preparar água aromatizada</Link> e <Link href="/blog/picole-caseiro-frutas-agua-iogurte-congelar">como fazer picolé de frutas com água ou iogurte</Link>.</p>
+          <p>Vai levar um acompanhamento frio? Veja <Link href="/blog/vinagrete-churrasco-preparar-guardar-calor">como preparar e conservar o vinagrete de churrasco</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Monte um cardápio para os próximos dias</h2><p>Gere uma sugestão de plano alimentar e ajuste as refeições à sua rotina e aos ingredientes disponíveis.</p></div>
             <Link className={styles.premiumBtn} href="/">Gerar meu plano alimentar</Link>

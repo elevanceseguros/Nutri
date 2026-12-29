@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/vinagrete-churrasco-preparar-guardar-calor`, lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/lentilha-ano-novo-preparar-vespera-servir-sobras`, lastModified: new Date('2026-12-28'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/gelo-para-bebidas-gelo-caixa-termica-como-separar`, lastModified: new Date('2026-12-27'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/picole-caseiro-frutas-agua-iogurte-congelar`, lastModified: new Date('2026-12-26'), changeFrequency: 'monthly', priority: 0.8 },

@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "vinagrete-churrasco-preparar-guardar-calor",
+    "titulo": "Vinagrete de Churrasco: Como Preparar e Conservar no Calor",
+    "descricao": "Separe o preparo do serviço à mesa e saiba por que vinagre não substitui higiene nem refrigeração.",
+    "data": "29 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Cozinha e verão",
+    "emoji": "🍅"
+  },
+  {
     "slug": "lentilha-ano-novo-preparar-vespera-servir-sobras",
     "titulo": "Lentilha de Ano-Novo: Como Preparar na Véspera e Guardar as Sobras",
     "descricao": "Organize a lentilha para a virada: resfrie em porções, escolha como servir e guarde as sobras com segurança.",
