@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "churrasco-carne-crua-assada-pratos-pegadores",
+    "titulo": "Churrasco Seguro: Por Que Separar Pratos e Pegadores da Carne Crua e da Assada?",
+    "descricao": "Organize a bancada e a grelha para que travessas, pegadores e marinada da carne crua não contaminem os alimentos prontos.",
+    "data": "30 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Cozinha e verão",
+    "emoji": "🍽️"
+  },
+  {
     "slug": "vinagrete-churrasco-preparar-guardar-calor",
     "titulo": "Vinagrete de Churrasco: Como Preparar e Conservar no Calor",
     "descricao": "Separe o preparo do serviço à mesa e saiba por que vinagre não substitui higiene nem refrigeração.",

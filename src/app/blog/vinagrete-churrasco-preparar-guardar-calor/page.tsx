@@ -40,6 +40,7 @@ export default function Post() {
           <h2>O que fazer com o que sobrou?</h2>
           <p>Não devolva ao pote limpo a porção que passou pela mesa. Descarte a que ultrapassou o limite ou cujo tempo de exposição é desconhecido. Para a reserva mantida no frio, identifique a data de preparo e consuma prontamente. Não use cheiro, cor ou quantidade de vinagre como teste de segurança.</p>
           <p>Leia também: <Link href="/blog/tomate-verde-maduro-geladeira-conservar-preparar">como escolher e conservar tomates</Link>, <Link href="/blog/vinagre-alcool-maca-balsamico-como-escolher">como escolher o vinagre pelo sabor</Link> e <Link href="/blog/gelo-para-bebidas-gelo-caixa-termica-como-separar">como separar o gelo da caixa térmica</Link>.</p>
+          <p>Vai preparar a carne junto? Veja <Link href="/blog/churrasco-carne-crua-assada-pratos-pegadores">como separar pratos e pegadores do churrasco</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Organize as próximas refeições</h2><p>Gere uma sugestão de plano alimentar e adapte os pratos ao que você tem em casa e à sua rotina.</p></div>
             <Link className={styles.premiumBtn} href="/">Gerar meu plano alimentar</Link>
