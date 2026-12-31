@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "camarao-cru-pre-cozido-descongelar-ceia",
+    "titulo": "Camarão Cru ou Pré-Cozido na Ceia: Como Descongelar e Preparar",
+    "descricao": "Confira o rótulo, descongele na geladeira e siga um preparo diferente para camarão cru e pré-cozido, do freezer à travessa.",
+    "data": "31 de dezembro de 2026",
+    "tempo": "5 min de leitura",
+    "tag": "Cozinha e verão",
+    "emoji": "🦐"
+  },
+  {
     "slug": "churrasco-carne-crua-assada-pratos-pegadores",
     "titulo": "Churrasco Seguro: Por Que Separar Pratos e Pegadores da Carne Crua e da Assada?",
     "descricao": "Organize a bancada e a grelha para que travessas, pegadores e marinada da carne crua não contaminem os alimentos prontos.",

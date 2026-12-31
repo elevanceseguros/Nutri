@@ -39,6 +39,7 @@ export default function Post() {
           <h2>E na caixa térmica?</h2>
           <p>Transporte carnes cruas em recipientes bem fechados, de preferência separados dos pratos prontos. Se usar uma única caixa, coloque os crus na parte inferior e os alimentos prontos em recipientes fechados acima deles, sem contato com os líquidos do fundo. Se houver vazamento direto no vinagrete ou em outro alimento pronto, descarte a porção atingida.</p>
           <p>Leia também: <Link href="/blog/vinagrete-churrasco-preparar-guardar-calor">como conservar o vinagrete no calor</Link>, <Link href="/blog/carne-marinada-geladeira-tempo-reutilizar-marinada">como lidar com a marinada</Link> e <Link href="/blog/frango-cru-lavar-ou-nao-seguranca-cozinha">por que não lavar o frango cru</Link>.</p>
+          <p>Vai servir frutos do mar? Veja também <Link href="/blog/camarao-cru-pre-cozido-descongelar-ceia">como preparar camarão cru ou pré-cozido</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Organize as próximas refeições</h2><p>Gere uma sugestão de plano alimentar e adapte os pratos à sua rotina e aos ingredientes disponíveis.</p></div>
             <Link className={styles.premiumBtn} href="/">Gerar meu plano alimentar</Link>
