@@ -5,6 +5,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   // Artigos em ordem cronológica decrescente.
   return [
+    { url: `${baseUrl}/blog/pessego-fresco-ou-em-calda-comparar-rotulo`, lastModified: new Date('2027-01-01'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/camarao-cru-pre-cozido-descongelar-ceia`, lastModified: new Date('2026-12-31'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/churrasco-carne-crua-assada-pratos-pegadores`, lastModified: new Date('2026-12-30'), changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blog/vinagrete-churrasco-preparar-guardar-calor`, lastModified: new Date('2026-12-29'), changeFrequency: 'monthly', priority: 0.8 },

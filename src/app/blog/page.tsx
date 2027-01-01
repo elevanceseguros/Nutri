@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "pessego-fresco-ou-em-calda-comparar-rotulo",
+    "titulo": "Pêssego Fresco ou em Calda: Como Escolher e Comparar o Rótulo",
+    "descricao": "Compare ingredientes, açúcares adicionados e peso drenado para escolher entre pêssego fresco e em calda conforme o uso na cozinha.",
+    "data": "1 de janeiro de 2027",
+    "tempo": "5 min de leitura",
+    "tag": "Compras e cozinha",
+    "emoji": "🍑"
+  },
+  {
     "slug": "camarao-cru-pre-cozido-descongelar-ceia",
     "titulo": "Camarão Cru ou Pré-Cozido na Ceia: Como Descongelar e Preparar",
     "descricao": "Confira o rótulo, descongele na geladeira e siga um preparo diferente para camarão cru e pré-cozido, do freezer à travessa.",

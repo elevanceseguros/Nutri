@@ -39,6 +39,7 @@ export default function Post() {
           <p>Para uma entrada fria, leve uma travessa pequena à mesa e deixe a reserva na geladeira. Para servir quente, cozinhe perto da refeição; a Anvisa recomenda manter preparações quentes acima de 60 °C até servir. Use utensílios limpos e não reponha a reserva sobre o que já ficou exposto.</p>
           <p>A FDA orienta não deixar pescados e outros perecíveis sem controle de temperatura por mais de duas horas, ou uma hora se o ambiente passar de aproximadamente 32 °C. Conte também o tempo de montagem e transporte fora do frio. Se não souber quanto tempo a porção ficou exposta, descarte-a em vez de provar para decidir.</p>
           <p>Leia também: <Link href="/blog/peixe-fresco-congelado-como-escolher-descongelar">como escolher e descongelar peixe</Link> e <Link href="/blog/churrasco-carne-crua-assada-pratos-pegadores">como separar utensílios de alimentos crus e prontos</Link>.</p>
+          <p>Para a sobremesa, veja também <Link href="/blog/pessego-fresco-ou-em-calda-comparar-rotulo">como comparar pêssego fresco e em calda</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Organize as próximas refeições</h2><p>Gere uma sugestão de plano alimentar e adapte os pratos à sua rotina e aos ingredientes disponíveis.</p></div>
             <Link className={styles.premiumBtn} href="/">Gerar meu plano alimentar</Link>
