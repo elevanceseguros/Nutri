@@ -15,6 +15,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    "slug": "melancia-inteira-ou-cortada-comprar-lavar-guardar",
+    "titulo": "Melancia Inteira ou Cortada? Como Comprar, Lavar e Guardar",
+    "descricao": "Veja quando comprar a melancia inteira ou já cortada, por que lavar a casca antes de fatiar e como manter a fruta fria até servir.",
+    "data": "2 de janeiro de 2027",
+    "tempo": "4 min de leitura",
+    "tag": "Compras e cozinha",
+    "emoji": "🍉"
+  },
+  {
     "slug": "pessego-fresco-ou-em-calda-comparar-rotulo",
     "titulo": "Pêssego Fresco ou em Calda: Como Escolher e Comparar o Rótulo",
     "descricao": "Compare ingredientes, açúcares adicionados e peso drenado para escolher entre pêssego fresco e em calda conforme o uso na cozinha.",

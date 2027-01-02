@@ -38,6 +38,7 @@ export default function Post() {
           <p>Escorrer tira o líquido que você serviria junto, mas não informa quanto açúcar ficou na fruta. Não use a tabela da embalagem para estimar uma redução que ela não mede. Para iogurte natural ou uma salada de frutas, experimente usar a fruta fresca cortada na hora; se a receita pede metades macias para decorar, a versão em calda pode facilitar a montagem.</p>
           <p>Antes de comprar, faça uma conta simples: se a receita só usa as metades, compare o preço pelo peso drenado, não pelo peso total da lata. Depois de abrir, siga as instruções de refrigeração e prazo de consumo do rótulo.</p>
           <p>Leia também: <Link href="/blog/como-ler-rotulo-de-alimentos">como ler rótulos de alimentos</Link> e <Link href="/blog/frutas-ceia-natal-higienizar-cortar-guardar-seguranca">como higienizar e guardar frutas cortadas</Link>.</p>
+          <p>Na mesma compra, veja <Link href="/blog/melancia-inteira-ou-cortada-comprar-lavar-guardar">quando escolher melancia inteira ou já cortada</Link>.</p>
           <section className={styles.premiumBanner} data-cta="final">
             <div className={styles.premiumHeader}><h2>Organize as próximas refeições</h2><p>Gere uma sugestão de plano alimentar e adapte os pratos à sua rotina e aos ingredientes disponíveis.</p></div>
             <Link className={styles.premiumBtn} href="/">Gerar meu plano alimentar</Link>
